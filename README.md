@@ -94,3 +94,5 @@ If you’d like to support the continued development of Subtitle Edit, please co
 - [Donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=4XEHVLANCQBCU)
 
 ---
+
+This project is completely free and open-source. If you enjoy it and feel like buying me a coffee, you can optionally tip on [Ko-fi](https://ko-fi.com/neck0l) — zero pressure.
